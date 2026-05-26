@@ -1,2 +1,1 @@
-# 1324081-Anastasia
-Profile developer dan aplikasi yang ingin dibuat
+# 1324081-Anastasia 
